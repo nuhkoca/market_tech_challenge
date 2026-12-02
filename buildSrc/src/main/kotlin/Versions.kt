@@ -5,7 +5,7 @@ object Versions {
 
     // Gradle plugins
     const val gradle_plugin = "9.5.3"
-    const val kotlin_gradle_plugin = "2.4.21"
+    const val kotlin_gradle_plugin = "2.5.0"
 
     // UI
     const val appcompat = "1.8.0"
