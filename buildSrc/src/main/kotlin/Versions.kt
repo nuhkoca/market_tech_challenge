@@ -41,7 +41,7 @@ object Versions {
     // Static code analysis
     const val detekt = "1.23.8"
     const val ben_manes = "0.67.0"
-    const val ktlint = "15.0.0"
+    const val ktlint = "15.0.1"
 
     // Testing
     const val test_core = "1.7.0"
